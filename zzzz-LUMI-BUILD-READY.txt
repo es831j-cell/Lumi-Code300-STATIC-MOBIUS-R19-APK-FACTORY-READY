@@ -1,0 +1,16 @@
+LUMI PHASE 4 BUILD READY
+Lumi: versionCode 277 / 4.0.30-phase4-post-change-certification-r1
+Guardian: versionCode 6 / 1.5-post-change-certification
+Purpose: automatic Guardian-owned post-change diagnostics, certification evidence, bounded retries, and explicit recovery state.
+
+CODE287: Fast Brain cold-start timeout + automatic strong fallback; APK Factory ready.
+
+CODE288: Persistent main-screen Listen + Stop listening controls; APK Factory ready.
+
+CODE289: Responsive Routing R8; 4.5s local deadline, 2.8s strong-brain hedge, live-data bypass, visible brain state, richer local diagnostics, 15-minute conversation idle window; APK Factory ready.
+
+CODE290: Fast Brain Foreground Isolation R9; normal conversation no longer invokes Fast Brain, strong brain is primary, live tools/rules remain ahead, and cloud failure uses safe offline fallback instead of unstable local inference. APK Factory ready.
+
+CODE291: Voice admission + online routing R10; explicit Listen overrides keyboard gating; direct live providers + one online fallback. APK Factory ready.
+
+CODE292: Live Data + Factory Exit R11; Android system-clock answers for time, dedicated weather first with Android-location or network-location fallback, Guardian routine core-update handoff retained. Intended as the last routine APK Factory foundation build; APK Factory remains recovery-only after Guardian setup certifies.
